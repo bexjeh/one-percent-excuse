@@ -7,9 +7,9 @@
 // Deterministic: the same bytes on every run. Standard library only.
 //
 // The line, written in this session: the laptop blames its social battery.
-// The joke is the double meaning — the machine claims it ran out of people
-// long before it ran out of power, and the last percent is just the real
-// battery catching up with the mood. First person, one breath, no charger
+// The humor turns on the swap: the laptop confesses it was socially
+// exhausted long before the meter hit one, so the final percent merely
+// lets its body quit the way its mood already did. First person, one
 // gag, no tabs, no resignation letter, no "spending it on this sentence".
 
 import { mkdirSync, writeFileSync } from "node:fs";
